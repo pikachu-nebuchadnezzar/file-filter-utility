@@ -1,0 +1,16 @@
+# Скомпилированные файлы и артефакты сборки
+target/
+*.class
+
+# Файлы IDE (IntelliJ IDEA, Eclipse, VS Code)
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Логи и системный мусор
+*.log
+.DS_Store
+Thumbs.db
